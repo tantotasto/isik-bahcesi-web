@@ -118,11 +118,34 @@ function later(){setTimeout(nudge,60);setTimeout(nudge,350);setTimeout(nudge,100
 if(window.visualViewport){window.visualViewport.addEventListener('resize',later);}
 window.addEventListener('orientationchange',later);window.addEventListener('pageshow',later);
 window.addEventListener('load',function(){later();setTimeout(nudge,2500);});
-if('serviceWorker' in navigator && location.protocol==='https:'){navigator.serviceWorker.getRegistration().then(function(reg){
-if(!reg)return;function ask(w){if(w&&navigator.serviceWorker.controller){w.postMessage('update');}}
-if(reg.waiting)ask(reg.waiting);
-reg.addEventListener('updatefound',function(){var n=reg.installing;if(!n)return;n.addEventListener('statechange',function(){if(n.state==='installed')ask(n);});});
-reg.update();}).catch(function(){});}
+})();</script>
+<style>/*IB_PORTRAIT*/
+#ib-rotate{position:fixed;inset:0;z-index:9999;display:none;background:#0a0d1a;color:#f2e9cf;font-family:-apple-system,system-ui,'Nunito',sans-serif;align-items:center;justify-content:center;text-align:center;padding:24px;font-size:16px;line-height:1.6}
+@media (orientation:landscape) and (max-device-width:1024px){#ib-rotate{display:flex}}
+</style>
+<div id="ib-rotate">📱 Lütfen cihazını dikey (portrait) konuma çevir.</div>
+<script>/*IB_PORTRAIT*/(function(){
+function lock(){try{var so=screen.orientation;if(so&&so.lock){so.lock('portrait').catch(function(){});}}catch(e){}}
+window.addEventListener('load',lock);
+document.addEventListener('click',lock,{once:true});
+})();</script>
+<style>/*IB_UPDATE*/
+#ib-upd{position:fixed;left:50%;bottom:calc(14px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:60;display:none;background:#1c1f26;color:#f2e9cf;border:1px solid #c8862b;border-radius:14px;padding:10px 14px;font-family:-apple-system,system-ui,'Nunito',sans-serif;font-size:13px;align-items:center;gap:10px;box-shadow:0 8px 20px rgba(0,0,0,.4)}
+#ib-upd.on{display:flex}
+#ib-upd button{font:inherit;font-weight:600;background:#c8862b;color:#fff;border:none;border-radius:8px;padding:6px 12px;cursor:pointer}
+</style>
+<div id="ib-upd"><span>Yeni sürüm hazır</span><button type="button" id="ib-upd-go">Yenile</button></div>
+<script>/*IB_UPDATE*/(function(){
+if(!('serviceWorker' in navigator) || location.protocol!=='https:')return;
+var banner=document.getElementById('ib-upd'),btn=document.getElementById('ib-upd-go'),worker=null;
+function show(w){worker=w;banner.className='on';}
+btn.addEventListener('click',function(){if(worker&&navigator.serviceWorker.controller){worker.postMessage('update');}banner.className='';});
+navigator.serviceWorker.getRegistration().then(function(reg){
+if(!reg)return;
+if(reg.waiting)show(reg.waiting);
+reg.addEventListener('updatefound',function(){var n=reg.installing;if(!n)return;n.addEventListener('statechange',function(){if(n.state==='installed'&&navigator.serviceWorker.controller)show(n);});});
+reg.update();
+}).catch(function(){});
 })();</script>
 <style>/*IB_A2HS*/
 #ib-a2hs{position:fixed;inset:0;z-index:50;display:none;font-family:-apple-system,system-ui,'Nunito',sans-serif;-webkit-user-select:none;user-select:none}
@@ -167,7 +190,7 @@ setTimeout(function(){if(get()!=='1')el.className='on';},force?300:3000);
 })();</script>
 <script src="index.js"></script>
 		<script>
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":false,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":2688504,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4,"serviceWorker":"index.service.worker.js"};
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":false,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":4951704,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4,"serviceWorker":"index.service.worker.js"};
 const GODOT_THREADS_ENABLED = false;
 const engine = new Engine(GODOT_CONFIG);
 
