@@ -124,6 +124,47 @@ if(reg.waiting)ask(reg.waiting);
 reg.addEventListener('updatefound',function(){var n=reg.installing;if(!n)return;n.addEventListener('statechange',function(){if(n.state==='installed')ask(n);});});
 reg.update();}).catch(function(){});}
 })();</script>
+<style>/*IB_A2HS*/
+#ib-a2hs{position:fixed;inset:0;z-index:50;display:none;font-family:-apple-system,system-ui,'Nunito',sans-serif;-webkit-user-select:none;user-select:none}
+#ib-a2hs.on{display:block}
+#ib-a2hs .bd{position:absolute;inset:0;background:rgba(10,12,16,.38)}
+#ib-a2hs .sh{position:absolute;left:16px;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));max-width:420px;margin:0 auto;background:#fffdf7;border:1px solid #e7cf8a;border-radius:20px;box-shadow:0 16px 32px rgba(0,0,0,.35);overflow:hidden;color:#1c1f26;animation:ibup .35s ease-out}
+@keyframes ibup{from{transform:translateY(40px);opacity:0}to{transform:none;opacity:1}}
+#ib-a2hs .hd{display:flex;align-items:flex-start;gap:12px;padding:20px 20px 16px}
+#ib-a2hs .ic{flex:0 0 auto;width:32px;height:32px;border-radius:9px;background:#c8862b;display:flex;align-items:center;justify-content:center;font-size:16px}
+#ib-a2hs h2{font-weight:600;font-size:16px;margin:0 0 4px;color:#4a2f0b;line-height:1.3}
+#ib-a2hs .hd p{margin:0;font-size:12.5px;line-height:1.5;color:#8a7f68}
+#ib-a2hs .st{display:flex;flex-direction:column;padding:0 20px 20px}
+#ib-a2hs .s{display:grid;grid-template-columns:24px 1fr;column-gap:12px;padding:8px 0}
+#ib-a2hs .s+.s{border-top:1px solid #f2e9cf}
+#ib-a2hs .n{width:24px;height:24px;border-radius:50%;border:1.5px solid #c8862b;color:#4a2f0b;font-size:11.5px;font-weight:700;display:flex;align-items:center;justify-content:center;align-self:center;box-sizing:border-box}
+#ib-a2hs .t{font-size:13.5px;line-height:1.6;color:#4b4030;align-self:center}
+#ib-a2hs .c{display:inline-flex;align-items:center;gap:4px;background:#f2e9cf;color:#4a2f0b;border-radius:7px;padding:2px 8px;font-size:12.5px;font-weight:500}
+#ib-a2hs .ft{display:flex;justify-content:flex-end;padding:4px 20px 20px}
+#ib-a2hs button{font:inherit;font-weight:600;font-size:13.5px;background:#c8862b;color:#fff;border:none;border-radius:10px;padding:10px 22px;cursor:pointer}
+</style>
+<div id="ib-a2hs" role="dialog" aria-label="Ana ekrana ekle"><div class="bd"></div><div class="sh">
+<div class="hd"><div class="ic">🌱</div><div><h2>Tam ekranda oynamak için</h2><p>Ana ekrandan açarsan adres çubuğu olmadan ve daha hızlı çalışır.</p></div></div>
+<div class="st">
+<div class="s"><div class="n">1</div><div class="t">Alttaki <span class="c">Paylaş ⬆️</span> düğmesine dokun</div></div>
+<div class="s"><div class="n">2</div><div class="t"><span class="c">Ana Ekrana Ekle</span> seçeneğini seç</div></div>
+<div class="s"><div class="n">3</div><div class="t">Sağ üstteki <span class="c">Ekle</span> düğmesine dokun</div></div>
+</div>
+<div class="ft"><button type="button" id="ib-a2hs-ok">Anladım</button></div>
+</div></div>
+<script>/*IB_A2HS*/(function(){
+var K='ib_a2hs_ok',el=document.getElementById('ib-a2hs');
+function get(){try{return localStorage.getItem(K);}catch(e){return null;}}
+var force=/[?&]a2hs=1/.test(location.search);
+var ua=navigator.userAgent||'';
+var ios=/iPhone|iPad|iPod/.test(ua)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+var standalone=navigator.standalone===true||(window.matchMedia&&window.matchMedia('(display-mode: standalone)').matches);
+var stop=function(e){e.stopPropagation();};
+['pointerdown','pointerup','touchstart','touchend','mousedown','mouseup','click'].forEach(function(t){el.addEventListener(t,stop);});
+document.getElementById('ib-a2hs-ok').addEventListener('click',function(){try{localStorage.setItem(K,'1');}catch(e){}el.className='';});
+if(get()==='1'||standalone||!(ios||force))return;
+setTimeout(function(){if(get()!=='1')el.className='on';},force?300:3000);
+})();</script>
 <script src="index.js"></script>
 		<script>
 const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":false,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":2688504,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4,"serviceWorker":"index.service.worker.js"};
