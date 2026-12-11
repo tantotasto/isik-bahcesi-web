@@ -7,7 +7,7 @@
 **Sakin, uzun soluklu bir ışık toplama (idle) oyunu.**
 Küreye dokun, minik ışık yaratıkları büyüt, bahçeni dört çağ boyunca genişlet.
 
-**[▶ Tarayıcıda oyna](https://tantotasto.github.io/isik-bahcesi-web/)** · **[⬇ Android APK](https://github.com/tantotasto/isik-bahcesi-web/releases/latest)** · Sürüm **v0.7.11**
+**[▶ Tarayıcıda oyna](https://tantotasto.github.io/isik-bahcesi-web/)** · **[⬇ Android APK](https://github.com/tantotasto/isik-bahcesi-web/releases/latest)** · Sürüm **v0.7.12**
 
 </div>
 
@@ -30,7 +30,7 @@ Küreye dokun, minik ışık yaratıkları büyüt, bahçeni dört çağ boyunca
 | Çağ | Nasıl açılır | Getirdikleri |
 |---|---|---|
 | 1 · Alacakaranlık Bahçesi | Başlangıç | İlk yaratıklar, görev zinciri, süs mağazası |
-| 2 · Ay Ormanı | 5. yaratık ve ilk Yeniden Doğuş | **Işık Yağmuru** (yıldız yakala, x3 çılgınlık), yaratık **sinerjileri** |
+| 2 · Ay Ormanı | 5. yaratık **ve** 2 Yeniden Doğuş | **Işık Yağmuru** (yıldız yakala, x3 çılgınlık), yaratık **sinerjileri** |
 | 3 · Yıldız Denizi | Işık Ağacı **ve** 8 Yeniden Doğuş | 15 düğümlü **Takımyıldız Ağacı**, yaratık **evrimi** (Parlak, Göksel) |
 | 4 · Işığın Kaynağı | 12. yaratık **ve** 26 Yeniden Doğuş | **Yükseliş** ve Kozmik Öz, **seferler**, Öz yükseltmeleri, Yıldız seviyeleri |
 
@@ -62,7 +62,13 @@ Küreye dokun, minik ışık yaratıkları büyüt, bahçeni dört çağ boyunca
 - **Dil:** şimdilik yalnızca Türkçe. İngilizce desteği planlanıyor.
 - **Yavaş mı?** Ayarlar → Grafik kalitesi → **Düşük**.
 
-## Son sürüm: v0.7.11
+## Son sürüm: v0.7.12
+
+- Yeni özellikler açılınca kısa tanıtım kartları çıkıyor: Takımyıldız, Mağaza, Yeniden Doğuş, Işık Yağmuru, sinerji, Yıldız Görevleri, evrim, Seferler, Yükseliş ve Öz Mağazası. Her kart bir kez gösterilir.
+- Yeni oyunculara kısa bir başlangıç rehberi ve bahçeye isim verme adımı.
+- Ay Ormanı için 5. yaratık ve 2 Yeniden Doğuş gerekir.
+
+v0.7.11:
 
 - Reklam hakları ayrıldı: 15 dakikalık 2x takviye günde 10, 1 saatlik ışık günde 5 kez. Kalan hak sayısı artık gösterilmiyor.
 
