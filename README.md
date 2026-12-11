@@ -7,7 +7,7 @@
 **Sakin, uzun soluklu bir ışık toplama (idle) oyunu.**
 Küreye dokun, minik ışık yaratıkları büyüt, bahçeni dört çağ boyunca genişlet.
 
-**[▶ Tarayıcıda oyna](https://tantotasto.github.io/isik-bahcesi-web/)** · **[⬇ Android APK](https://github.com/tantotasto/isik-bahcesi-web/releases/latest)** · Sürüm **v0.7.6**
+**[▶ Tarayıcıda oyna](https://tantotasto.github.io/isik-bahcesi-web/)** · **[⬇ Android APK](https://github.com/tantotasto/isik-bahcesi-web/releases/latest)** · Sürüm **v0.7.7**
 
 </div>
 
@@ -62,7 +62,11 @@ Küreye dokun, minik ışık yaratıkları büyüt, bahçeni dört çağ boyunca
 - **Dil:** şimdilik yalnızca Türkçe. İngilizce desteği planlanıyor.
 - **Yavaş mı?** Ayarlar → Grafik kalitesi → **Düşük**.
 
-## Son sürüm: v0.7.6
+## Son sürüm: v0.7.7
+
+- Üst satırdaki bahçe adı artık ekranın tam ortasında duruyor (iPhone'da sağa kayıyordu).
+
+v0.7.6:
 
 - Ekonomi temposu yavaşlatıldı: Yıldız Tozu bonusu kademeli artıyor, süsler ve Takımyıldız düğümleri daha değerli. Eski kayıtlarda kazanılmış bonus aynen korunur.
 - Elle toplama x2 oldu; hızlı dokunurken anlık "≈ ışık/sn" kazancı görünüyor.
