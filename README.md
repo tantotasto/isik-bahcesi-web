@@ -7,7 +7,7 @@
 **Sakin, uzun soluklu bir ışık toplama (idle) oyunu.**
 Küreye dokun, minik ışık yaratıkları büyüt, bahçeni dört çağ boyunca genişlet.
 
-**[▶ Tarayıcıda oyna](https://tantotasto.github.io/isik-bahcesi-web/)** · **[⬇ Android APK](https://github.com/tantotasto/isik-bahcesi-web/releases/latest)** · Sürüm **v0.7.13**
+**[▶ Tarayıcıda oyna](https://tantotasto.github.io/isik-bahcesi-web/)** · **[⬇ Android APK](https://github.com/tantotasto/isik-bahcesi-web/releases/latest)** · Sürüm **v0.7.14**
 
 </div>
 
@@ -64,7 +64,11 @@ Ay Ormanı açıldıktan sonra Yeniden Doğuş'la ilk bölgeye dönsen de **Iş�
 - **Dil:** şimdilik yalnızca Türkçe. İngilizce desteği planlanıyor.
 - **Yavaş mı?** Ayarlar → Grafik kalitesi → **Düşük**.
 
-## Son sürüm: v0.7.13
+## Son sürüm: v0.7.14
+
+- Android: yeni sürüm çıkınca ana ekranda "Yeni sürüm hazır" bildirimi gelir; İndir ile sürüm sayfası açılır.
+
+v0.7.13:
 
 - Takımyıldız artık Işık Ağacı ve 5 Yeniden Doğuş ile açılıyor (önceden 8). Kilit ekranında ilerlemen görünür.
 - Kaç kez Yeniden Doğduğun artık Bahçe ekranında yazıyor.
